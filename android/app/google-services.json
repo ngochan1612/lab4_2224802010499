@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "328002994677",
+    "project_id": "contactsapp-48151",
+    "storage_bucket": "contactsapp-48151.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328002994677:android:d8e9cac58c455ed783e0bc",
+        "android_client_info": {
+          "package_name": "com.example.lab4_2224802010499"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "328002994677-6csuo6abo92mgmpkrde8gpg2o70vjoek.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lab4_2224802010499",
+            "certificate_hash": "e19c0917a21981313b08bbd07580d9f878eb4e32"
+          }
+        },
+        {
+          "client_id": "328002994677-lc4h88jhpnbqjjuiuucevrrjgn14gq7k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiByVi3mmhTZbZ5fRY0pNOeGR8xjDWG_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "328002994677-lc4h88jhpnbqjjuiuucevrrjgn14gq7k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
